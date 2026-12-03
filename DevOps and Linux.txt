@@ -1,0 +1,51 @@
+DevOps and Linux
+
+Connecting user to a far away VM or Server
+- through RDP (Remote Desktop Protocol)
+- through SSH (Secure Shell)
+- through AnyDesk
+
+Heart of OS -> Kernel
+For Linux -> Linux Kernel
+
+Shell
+-----
+Terminal to interact with Kernel through certain commands.
+Gateway between kernel and user.
+
+Bootloader
+----------
+
+When starting the computer system, OS files starts to run using bootloader
+
+eg. GRUB is the program on Linux -> helps to bootloading the system.
+
+Desktop Enviornment
+-------------------
+
+Contains all the apps, like terminal, and other apps.
+
+Linux System architechure
+-------------------------
+
+Hardware <- Kernel <- Shell <- Utilities <- Application
+
+
+Commands
+--------
+CPU/Process running -> Top
+Hard disk usage -> df -h
+Ram -> free
+
+Diff between UNIX and Linux
+---------------------------
+
+States of the process
+---------------------
+
+
+
+
+
+
+
